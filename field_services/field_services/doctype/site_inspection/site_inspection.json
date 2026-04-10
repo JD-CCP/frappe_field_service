@@ -1,0 +1,230 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-12-12 21:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "customer",
+  "project",
+  "inspection_date",
+  "inspector",
+  "sb_site",
+  "site_name",
+  "customer_address",
+  "customer_address_display",
+  "site_address",
+  "site_scope",
+  "inspection_tasks",
+  "sb_notes",
+  "notes",
+  "sb_routing",
+  "routing_required",
+  "routing_notes",
+  "sb_points",
+  "points",
+  "sb_routes",
+  "routes",
+  "sb_materials",
+  "materials",
+  "sb_standards",
+  "standard_copper_category",
+  "avg_cable_run_m",
+  "standard_fibre_type"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "FS-SI-.YYYY.-.####\nSI-.YYYY.-.####",
+   "reqd": 1,
+   "default": "FS-SI-.YYYY.-.####"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "default": "Today",
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Inspection Date",
+   "reqd": 1
+  },
+  {
+   "default": "__user",
+   "fieldname": "inspector",
+   "fieldtype": "Link",
+   "label": "Inspector",
+   "options": "User"
+  },
+  {
+   "fieldname": "sb_site",
+   "fieldtype": "Section Break",
+   "label": "Site"
+  },
+  {
+   "fieldname": "site_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Site Name"
+  },
+  {
+   "fieldname": "customer_address",
+   "fieldtype": "Link",
+   "label": "Customer Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "customer_address_display",
+   "fieldtype": "Small Text",
+   "label": "Address Display",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:!doc.customer_address",
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Manual Site Address"
+  },
+  {
+   "default": "Campus",
+   "description": "Controls the site structure you build under Locations.",
+   "fieldname": "site_scope",
+   "fieldtype": "Select",
+   "label": "Site Scope",
+   "options": "Campus\nBuilding\nFloor\nSpace",
+   "reqd": 1
+  },
+  {
+   "fieldname": "inspection_tasks",
+   "fieldtype": "Table",
+   "label": "Inspection Tasks",
+   "options": "Site Inspection Task"
+  },
+  {
+   "fieldname": "sb_standards",
+   "fieldtype": "Section Break",
+   "label": "Standards / Assumptions"
+  },
+  {
+   "default": "Cat6",
+   "fieldname": "standard_copper_category",
+   "fieldtype": "Select",
+   "label": "Copper Category",
+   "options": "Cat5e\nCat6\nCat6A\nOther"
+  },
+  {
+   "default": "30",
+   "description": "Used for best-practice material estimates (cable length).",
+   "fieldname": "avg_cable_run_m",
+   "fieldtype": "Float",
+   "label": "Avg Cable Run (m)"
+  },
+  {
+   "default": "OS2",
+   "fieldname": "standard_fibre_type",
+   "fieldtype": "Select",
+   "label": "Fibre Type",
+   "options": "OS2\nOM3\nOM4\nOther"
+  },
+  {
+   "fieldname": "sb_notes",
+   "fieldtype": "Section Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text Editor",
+   "label": "Inspection Notes"
+  },
+  {
+   "fieldname": "sb_routing",
+   "fieldtype": "Section Break",
+   "label": "Routing"
+  },
+  {
+   "default": "0",
+   "fieldname": "routing_required",
+   "fieldtype": "Check",
+   "label": "Routing Required"
+  },
+  {
+   "fieldname": "routing_notes",
+   "fieldtype": "Small Text",
+   "label": "Routing Notes / Materials"
+  },
+  {
+   "fieldname": "sb_points",
+   "fieldtype": "Section Break",
+   "label": "Points Required"
+  },
+  {
+   "fieldname": "points",
+   "fieldtype": "Table",
+   "label": "Points",
+   "options": "Site Inspection Point"
+  },
+  {
+   "fieldname": "sb_routes",
+   "fieldtype": "Section Break",
+   "label": "Routes"
+  },
+  {
+   "fieldname": "routes",
+   "fieldtype": "Table",
+   "label": "Routes",
+   "options": "Site Inspection Route"
+  },
+  {
+   "fieldname": "sb_materials",
+   "fieldtype": "Section Break",
+   "label": "Best-Practice Materials"
+  },
+  {
+   "fieldname": "materials",
+   "fieldtype": "Table",
+   "label": "Materials",
+   "options": "Site Inspection Material"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-12 21:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Field Services",
+ "name": "Site Inspection",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "site_name"
+}

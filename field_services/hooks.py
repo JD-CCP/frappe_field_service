@@ -25,8 +25,8 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/field_services/css/field_services.css"
-# app_include_js = "/assets/field_services/js/field_services.js"
+app_include_css = "/assets/field_services/css/google_places_autocomplete.css"
+app_include_js = "/assets/field_services/js/google_places_autocomplete.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/field_services/css/field_services.css"
@@ -43,7 +43,7 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {"Shift Assignment" : "public/js/shift_assignment.js"}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
@@ -82,8 +82,9 @@ app_license = "mit"
 # Installation
 # ------------
 
+after_install = "field_services.install.after_install"
+after_migrate = ["field_services.install.after_migrate"]
 # before_install = "field_services.install.before_install"
-# after_install = "field_services.install.after_install"
 
 # Uninstallation
 # ------------
@@ -129,21 +130,16 @@ app_license = "mit"
 # ---------------
 # Override standard doctype classes
 
-# override_doctype_class = {
-# 	"ToDo": "custom_app.overrides.CustomToDo"
-# }
+override_doctype_class = {
+	"Task": "field_services.field_services.overrides.custom_task.CustomTask"
+}
 
 # Document Events
 # ---------------
 # Hook on document methods and events
+# (Task double-booking is handled via override_doctype_class above)
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+# doc_events = {}
 
 # Scheduled Tasks
 # ---------------
@@ -241,4 +237,3 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-

@@ -1,0 +1,154 @@
+{
+    "charts": [],
+    "content": "[{\"id\":\"hdr_heading\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Field Services</b></span>\",\"col\":12}},{\"id\":\"sc_dispatch\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Field Dispatch Board\",\"col\":3}},{\"id\":\"sc_teams\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Technical Teams\",\"col\":3}},{\"id\":\"sc_tasks\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Jobs (Tasks)\",\"col\":3}},{\"id\":\"sc_shifts\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Shift Assignments\",\"col\":3}},{\"id\":\"spacer1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hdr_cards\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Setup & Configuration</b></span>\",\"col\":12}},{\"id\":\"sc_site_inspections\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Site Inspections\",\"col\":3}},{\"id\":\"sc_inspection_locations\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Inspection Locations\",\"col\":3}},{\"id\":\"sc_inspection_builder\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Inspection Builder\",\"col\":3}},{\"id\":\"sc_shift_types\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Shift Types\",\"col\":3}},{\"id\":\"spacer2\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"hdr_quick\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Quick Links</b></span>\",\"col\":12}},{\"id\":\"card_teams_ref\",\"type\":\"card\",\"data\":{\"card_name\":\"Teams\",\"col\":4}},{\"id\":\"card_dispatch_ref\",\"type\":\"card\",\"data\":{\"card_name\":\"Dispatch\",\"col\":4}}]",
+    "creation": "2025-12-07 23:10:51.750239",
+    "custom_blocks": [],
+    "docstatus": 0,
+    "doctype": "Workspace",
+    "for_user": "",
+    "hide_custom": 0,
+    "icon": "tool",
+    "idx": 0,
+    "is_hidden": 0,
+    "label": "Field Services",
+    "links": [
+        {
+            "hidden": 0,
+            "is_query_report": 0,
+            "label": "Teams",
+            "link_count": 0,
+            "link_type": "DocType",
+            "onboard": 1,
+            "type": "Card Break"
+        },
+        {
+            "hidden": 0,
+            "icon": "users",
+            "is_query_report": 0,
+            "label": "Technical Team",
+            "link_count": 0,
+            "link_to": "Technical Team",
+            "link_type": "DocType",
+            "onboard": 1,
+            "type": "Link"
+        },
+        {
+            "hidden": 0,
+            "is_query_report": 0,
+            "label": "Dispatch",
+            "link_count": 0,
+            "link_type": "DocType",
+            "onboard": 0,
+            "type": "Card Break"
+        },
+        {
+            "hidden": 0,
+            "icon": "calendar",
+            "is_query_report": 0,
+            "label": "Task",
+            "link_count": 0,
+            "link_to": "Task",
+            "link_type": "DocType",
+            "onboard": 0,
+            "type": "Link"
+        },
+        {
+            "hidden": 0,
+            "icon": "clock",
+            "is_query_report": 0,
+            "label": "Shift Assignment",
+            "link_count": 0,
+            "link_to": "Shift Assignment",
+            "link_type": "DocType",
+            "onboard": 0,
+            "type": "Link"
+        },
+        {
+            "hidden": 0,
+            "icon": "settings",
+            "is_query_report": 0,
+            "label": "Shift Type",
+            "link_count": 0,
+            "link_to": "Shift Type",
+            "link_type": "DocType",
+            "onboard": 0,
+            "type": "Link"
+        }
+    ],
+    "modified": "2026-02-24 12:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Field Services",
+    "name": "Field Services",
+    "number_cards": [],
+    "owner": "Administrator",
+    "parent_page": "",
+    "public": 1,
+    "quick_lists": [],
+    "restrict_to_domain": "",
+    "roles": [],
+    "sequence_id": 10.0,
+    "shortcuts": [
+        {
+            "color": "Purple",
+            "doc_view": "",
+            "icon": "broadcast",
+            "label": "Field Dispatch Board",
+            "link_to": "field-dispatch",
+            "type": "Page"
+        },
+        {
+            "color": "Green",
+            "doc_view": "List",
+            "icon": "users",
+            "label": "Technical Teams",
+            "link_to": "Technical Team",
+            "type": "DocType"
+        },
+        {
+            "color": "Blue",
+            "doc_view": "List",
+            "icon": "task",
+            "label": "Jobs (Tasks)",
+            "link_to": "Task",
+            "type": "DocType"
+        },
+        {
+            "color": "Orange",
+            "doc_view": "List",
+            "icon": "clock",
+            "label": "Shift Assignments",
+            "link_to": "Shift Assignment",
+            "type": "DocType"
+        },
+        {
+            "color": "Red",
+            "doc_view": "List",
+            "icon": "clipboard",
+            "label": "Site Inspections",
+            "link_to": "Site Inspection",
+            "type": "DocType"
+        },
+        {
+            "color": "Purple",
+            "doc_view": "List",
+            "icon": "map",
+            "label": "Inspection Locations",
+            "link_to": "Site Inspection Location",
+            "type": "DocType"
+        },
+        {
+            "label": "Inspection Builder",
+            "link_to": "site-inspection-builder",
+            "type": "Page"
+        },
+        {
+            "color": "Yellow",
+            "doc_view": "List",
+            "icon": "settings",
+            "label": "Shift Types",
+            "link_to": "Shift Type",
+            "type": "DocType"
+        }
+    ],
+    "title": "Field Services"
+}

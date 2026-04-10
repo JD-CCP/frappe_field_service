@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-12 21:30:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "from_location",
+  "to_location",
+  "route_type",
+  "pipe_material",
+  "pipe_size",
+  "surface_type",
+  "length_m",
+  "bends",
+  "custom_info",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "from_location",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "From",
+   "options": "Site Inspection Location"
+  },
+  {
+   "fieldname": "to_location",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "To",
+   "options": "Site Inspection Location"
+  },
+  {
+   "default": "Pipe",
+   "fieldname": "route_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Route Type",
+   "options": "Pipe\nCable Tray\nSurface\nExisting\nOther",
+   "reqd": 1
+  },
+  {
+   "default": "Not specified",
+   "depends_on": "eval:doc.route_type=='Pipe'",
+   "fieldname": "pipe_material",
+   "fieldtype": "Select",
+   "label": "Pipe Material",
+   "options": "Not specified\nPVC\nGalvanised\nOther"
+  },
+  {
+   "default": "Not specified",
+   "depends_on": "eval:doc.route_type=='Pipe'",
+   "fieldname": "pipe_size",
+   "fieldtype": "Select",
+   "label": "Pipe Size",
+   "options": "Not specified\n20mm\n25mm\n32mm\n40mm\n50mm"
+  },
+  {
+   "default": "Brick",
+   "fieldname": "surface_type",
+   "fieldtype": "Select",
+   "label": "Surface",
+   "options": "Brick\nDrywall\nCeiling\nOther"
+  },
+  {
+   "fieldname": "length_m",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Length (m)"
+  },
+  {
+   "fieldname": "bends",
+   "fieldtype": "Int",
+   "label": "Bends"
+  },
+  {
+   "fieldname": "custom_info",
+   "fieldtype": "Text Editor",
+   "label": "Custom Info"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-12-12 21:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Field Services",
+ "name": "Site Inspection Route",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

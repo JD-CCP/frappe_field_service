@@ -1,0 +1,182 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2025-12-12 21:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "inspection",
+  "location_type",
+  "location_code",
+  "location_label",
+  "parent_location",
+  "tia_606a_label",
+  "cb_details",
+  "is_new",
+  "cabinet_size",
+  "tray_qty",
+  "fan_qty",
+  "brush_panel_qty",
+  "custom_info",
+  "notes",
+  "tree_details",
+  "lft",
+  "rgt",
+  "old_parent"
+ ],
+ "fields": [
+  {
+   "fieldname": "inspection",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Site Inspection",
+   "options": "Site Inspection",
+   "reqd": 1
+  },
+  {
+   "fieldname": "location_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "Campus\nBuilding\nFloor\nSpace\nCabinet",
+   "reqd": 1
+  },
+  {
+   "description": "Use a TIA-606 style code (e.g. B1, R101, CAB-A). Must be unique within the inspection.",
+   "fieldname": "location_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "location_label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1
+  },
+  {
+   "fieldname": "parent_location",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Parent Location",
+   "options": "Site Inspection Location",
+   "search_index": 1
+  },
+  {
+   "description": "Optional free-form TIA-606 label (if different to Code).",
+   "fieldname": "tia_606a_label",
+   "fieldtype": "Data",
+   "label": "TIA-606 Label"
+  },
+  {
+   "fieldname": "cb_details",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.location_type=='Cabinet'",
+   "fieldname": "is_new",
+   "fieldtype": "Check",
+   "label": "New Cabinet"
+  },
+  {
+   "default": "Not specified",
+   "depends_on": "eval:doc.location_type=='Cabinet'",
+   "fieldname": "cabinet_size",
+   "fieldtype": "Select",
+   "label": "Cabinet Size",
+   "options": "Not specified\n4U\n6U\n9U\n12U\n15U\n18U\n22U\n27U\n32U\n37U\n42U\n47U"
+  },
+  {
+   "depends_on": "eval:doc.location_type=='Cabinet' && doc.is_new",
+   "fieldname": "tray_qty",
+   "fieldtype": "Int",
+   "label": "Tray Qty"
+  },
+  {
+   "depends_on": "eval:doc.location_type=='Cabinet' && doc.is_new",
+   "fieldname": "fan_qty",
+   "fieldtype": "Int",
+   "label": "Fan Qty"
+  },
+  {
+   "depends_on": "eval:doc.location_type=='Cabinet' && doc.is_new",
+   "fieldname": "brush_panel_qty",
+   "fieldtype": "Int",
+   "label": "Brush Panel Qty"
+  },
+  {
+   "fieldname": "custom_info",
+   "fieldtype": "Text Editor",
+   "label": "Custom Info"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Small Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "tree_details",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Tree Details"
+  },
+  {
+   "fieldname": "lft",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "lft",
+   "no_copy": 1,
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "rgt",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "rgt",
+   "no_copy": 1,
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "old_parent",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Old Parent",
+   "no_copy": 1,
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "is_tree": 1,
+ "links": [],
+ "modified": "2025-12-12 21:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Field Services",
+ "name": "Site Inspection Location",
+ "naming_rule": "By fieldname",
+ "nsm_parent_field": "parent_location",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "location_label"
+}
